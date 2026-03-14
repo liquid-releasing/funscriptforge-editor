@@ -1,0 +1,16 @@
+# Audio analysis
+librosa>=0.10.0
+madmom>=0.16.1
+aubio>=0.4.9
+
+# Source separation
+demucs>=4.0.0
+
+# Video analysis
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+scenedetect[opencv]>=0.6.0
+
+# Core
+numpy>=1.24.0
+ffmpeg-python>=0.2.0
